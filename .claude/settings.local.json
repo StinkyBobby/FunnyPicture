@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(dir *)",
+      "Bash(python *)",
+      "Bash(pip index *)",
+      "Bash(Select-String -Pattern \"0\\\\.10\\\\.\\\\d+\")",
+      "Bash(Select-Object -First 5)",
+      "Bash(D:\\\\PROJECT\\\\FunnyPicture\\\\venv\\\\Scripts\\\\pip.exe list *)",
+      "Bash(D:\\\\PROJECT\\\\FunnyPicture\\\\venv\\\\Scripts\\\\pip.exe uninstall *)",
+      "Bash(D:\\\\PROJECT\\\\FunnyPicture\\\\venv\\\\Scripts\\\\pip.exe install *)",
+      "Bash(\"venv\\\\Scripts\\\\pip.exe\" install *)",
+      "Bash('venv\\\\Scripts\\\\python.exe' -c ' *)"
+    ]
+  }
+}
